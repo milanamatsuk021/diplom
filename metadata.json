@@ -1,0 +1,5 @@
+{
+  "name": "3D Print Job Planner",
+  "description": "A web application for managing and planning 3D printing orders. It helps track orders, manage 3D models, schedule print jobs on different printers, and control material inventory.",
+  "requestFramePermissions": []
+}
